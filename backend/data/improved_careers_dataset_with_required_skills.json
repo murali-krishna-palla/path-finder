@@ -1,0 +1,869 @@
+[
+  {
+    "title": "Software Engineer",
+    "domain": "Engineering & Technology",
+    "summary": "Software Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Docker",
+      "Cybersecurity",
+      "TensorFlow",
+      "GraphQL",
+      "Azure",
+      "Project Management",
+      "Networking",
+      "Financial Analysis"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 61
+  },
+  {
+    "title": "Frontend Developer",
+    "domain": "Engineering & Technology",
+    "summary": "Frontend Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "Graphic Design",
+      "Azure",
+      "Research",
+      "PyTorch",
+      "Networking",
+      "Docker",
+      "Python"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 83
+  },
+  {
+    "title": "Backend Developer",
+    "domain": "Engineering & Technology",
+    "summary": "Backend Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Scikit-learn",
+      "PyTorch",
+      "AWS",
+      "Docker",
+      "Networking"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 95
+  },
+  {
+    "title": "Full Stack Developer",
+    "domain": "Engineering & Technology",
+    "summary": "Full Stack Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "CSS",
+      "Project Management",
+      "Agile",
+      "C++",
+      "Machine Learning",
+      "Docker",
+      "Figma"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 66
+  },
+  {
+    "title": "DevOps Engineer",
+    "domain": "Engineering & Technology",
+    "summary": "DevOps Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Azure",
+      "Java",
+      "Project Management",
+      "REST API",
+      "Python",
+      "Networking",
+      "Content Writing"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 67
+  },
+  {
+    "title": "Cloud Engineer",
+    "domain": "Engineering & Technology",
+    "summary": "Cloud Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Accounting",
+      "Data Visualization",
+      "UI Design",
+      "Teaching",
+      "Problem Solving",
+      "MongoDB"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 71
+  },
+  {
+    "title": "Cybersecurity Engineer",
+    "domain": "Engineering & Technology",
+    "summary": "Cybersecurity Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Statistics",
+      "HTML",
+      "Machine Learning",
+      "PyTorch",
+      "TensorFlow",
+      "UI Design",
+      "Java",
+      "Project Management"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 71
+  },
+  {
+    "title": "Mobile App Developer",
+    "domain": "Engineering & Technology",
+    "summary": "Mobile App Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Public Speaking",
+      "Machine Learning",
+      "Java",
+      "TensorFlow",
+      "HTML",
+      "Node.js",
+      "Project Management",
+      "Communication"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 95
+  },
+  {
+    "title": "Game Developer",
+    "domain": "Engineering & Technology",
+    "summary": "Game Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Financial Analysis",
+      "Graphic Design",
+      "Problem Solving",
+      "Linux",
+      "Java",
+      "PyTorch"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 68
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "domain": "Engineering & Technology",
+    "summary": "Embedded Systems Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Content Writing",
+      "Kubernetes",
+      "Java",
+      "Linux",
+      "Node.js",
+      "Public Speaking",
+      "Problem Solving",
+      "Research"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 88
+  },
+  {
+    "title": "Data Scientist",
+    "domain": "Data & AI",
+    "summary": "Data Scientist professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "CSS",
+      "UI Design",
+      "Accounting",
+      "PyTorch",
+      "MongoDB",
+      "Financial Analysis"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 67
+  },
+  {
+    "title": "Data Analyst",
+    "domain": "Data & AI",
+    "summary": "Data Analyst professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "C++",
+      "Figma",
+      "Python",
+      "Problem Solving",
+      "Java",
+      "Financial Analysis",
+      "GraphQL"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 71
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "domain": "Data & AI",
+    "summary": "Machine Learning Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "MongoDB",
+      "Project Management",
+      "Content Writing",
+      "SQL",
+      "Python",
+      "Problem Solving"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 65
+  },
+  {
+    "title": "AI Engineer",
+    "domain": "Data & AI",
+    "summary": "AI Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Content Writing",
+      "Communication",
+      "Graphic Design",
+      "Statistics",
+      "PyTorch",
+      "C++"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 61
+  },
+  {
+    "title": "NLP Engineer",
+    "domain": "Data & AI",
+    "summary": "NLP Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Scikit-learn",
+      "Graphic Design",
+      "JavaScript",
+      "Machine Learning",
+      "Java",
+      "Problem Solving",
+      "AWS",
+      "Node.js"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 75
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "domain": "Data & AI",
+    "summary": "Computer Vision Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Java",
+      "SQL",
+      "JavaScript",
+      "Project Management",
+      "AWS"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 63
+  },
+  {
+    "title": "Business Analyst",
+    "domain": "Business & Management",
+    "summary": "Business Analyst professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Kubernetes",
+      "PyTorch",
+      "Scikit-learn",
+      "Financial Analysis",
+      "MongoDB"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 89
+  },
+  {
+    "title": "Product Manager",
+    "domain": "Business & Management",
+    "summary": "Product Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "GraphQL",
+      "Figma",
+      "MongoDB",
+      "Deep Learning",
+      "Content Writing",
+      "Cybersecurity",
+      "Machine Learning",
+      "C++"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 92
+  },
+  {
+    "title": "Project Manager",
+    "domain": "Business & Management",
+    "summary": "Project Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "React",
+      "Public Speaking",
+      "Azure",
+      "UI Design",
+      "GraphQL",
+      "Node.js",
+      "Deep Learning",
+      "Content Writing"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 83
+  },
+  {
+    "title": "Operations Manager",
+    "domain": "Business & Management",
+    "summary": "Operations Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Azure",
+      "Agile",
+      "Cybersecurity",
+      "GraphQL",
+      "Node.js"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 92
+  },
+  {
+    "title": "Supply Chain Manager",
+    "domain": "Business & Management",
+    "summary": "Supply Chain Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Research",
+      "Accounting",
+      "SQL",
+      "Deep Learning",
+      "Statistics"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 82
+  },
+  {
+    "title": "Financial Analyst",
+    "domain": "Finance & Accounting",
+    "summary": "Financial Analyst professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "PostgreSQL",
+      "Cybersecurity",
+      "CSS",
+      "TensorFlow",
+      "Accounting",
+      "JavaScript",
+      "Python"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 82
+  },
+  {
+    "title": "Investment Banker",
+    "domain": "Finance & Accounting",
+    "summary": "Investment Banker professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Public Speaking",
+      "JavaScript",
+      "Docker",
+      "Networking",
+      "C++",
+      "Marketing Strategy"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 67
+  },
+  {
+    "title": "Chartered Accountant",
+    "domain": "Finance & Accounting",
+    "summary": "Chartered Accountant professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Financial Analysis",
+      "CSS",
+      "Kubernetes",
+      "Networking",
+      "MongoDB",
+      "Public Speaking",
+      "React",
+      "AWS"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 61
+  },
+  {
+    "title": "Risk Analyst",
+    "domain": "Finance & Accounting",
+    "summary": "Risk Analyst professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Project Management",
+      "REST API",
+      "Figma",
+      "MongoDB",
+      "Cybersecurity",
+      "Networking",
+      "AWS",
+      "GraphQL"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 84
+  },
+  {
+    "title": "Portfolio Manager",
+    "domain": "Finance & Accounting",
+    "summary": "Portfolio Manager professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "Linux",
+      "CSS",
+      "Accounting",
+      "AWS",
+      "Networking",
+      "Python"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 93
+  },
+  {
+    "title": "UI/UX Designer",
+    "domain": "Design & Creative",
+    "summary": "UI/UX Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Financial Analysis",
+      "Public Speaking",
+      "Marketing Strategy",
+      "PostgreSQL",
+      "Statistics"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 78
+  },
+  {
+    "title": "Graphic Designer",
+    "domain": "Design & Creative",
+    "summary": "Graphic Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Networking",
+      "Node.js",
+      "React",
+      "Problem Solving",
+      "C++",
+      "Azure",
+      "HTML"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 72
+  },
+  {
+    "title": "Product Designer",
+    "domain": "Design & Creative",
+    "summary": "Product Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "TensorFlow",
+      "Deep Learning",
+      "Public Speaking",
+      "Machine Learning",
+      "Teaching"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 63
+  },
+  {
+    "title": "Animation Artist",
+    "domain": "Design & Creative",
+    "summary": "Animation Artist professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Networking",
+      "Project Management",
+      "REST API",
+      "Azure",
+      "PostgreSQL",
+      "Marketing Strategy",
+      "Accounting"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 62
+  },
+  {
+    "title": "Video Editor",
+    "domain": "Design & Creative",
+    "summary": "Video Editor professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Linux",
+      "Content Writing",
+      "SQL",
+      "Communication",
+      "PyTorch"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 66
+  },
+  {
+    "title": "Doctor",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Doctor professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Statistics",
+      "Azure",
+      "Kubernetes",
+      "Deep Learning",
+      "Java",
+      "CSS",
+      "Scikit-learn",
+      "Accounting"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 94
+  },
+  {
+    "title": "Pharmacist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Pharmacist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "HTML",
+      "CSS",
+      "Figma",
+      "Teaching",
+      "Project Management"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 74
+  },
+  {
+    "title": "Biotechnologist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Biotechnologist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Docker",
+      "Cybersecurity",
+      "Graphic Design",
+      "Kubernetes",
+      "GraphQL",
+      "PyTorch",
+      "Problem Solving",
+      "TensorFlow"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 70
+  },
+  {
+    "title": "Clinical Researcher",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Clinical Researcher professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Cybersecurity",
+      "Java",
+      "Graphic Design",
+      "UI Design",
+      "Teaching"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 71
+  },
+  {
+    "title": "Nutritionist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Nutritionist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "SQL",
+      "Deep Learning",
+      "Agile",
+      "Graphic Design",
+      "Python",
+      "Accounting",
+      "Figma",
+      "CSS"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 68
+  },
+  {
+    "title": "Lawyer",
+    "domain": "Law & Legal Services",
+    "summary": "Lawyer professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Docker",
+      "Teaching",
+      "Communication",
+      "Java",
+      "Networking",
+      "PyTorch"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 83
+  },
+  {
+    "title": "Corporate Lawyer",
+    "domain": "Law & Legal Services",
+    "summary": "Corporate Lawyer professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "REST API",
+      "Kubernetes",
+      "HTML",
+      "Financial Analysis",
+      "Deep Learning"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 92
+  },
+  {
+    "title": "Legal Advisor",
+    "domain": "Law & Legal Services",
+    "summary": "Legal Advisor professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "Graphic Design",
+      "HTML",
+      "Data Visualization",
+      "SQL"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 69
+  },
+  {
+    "title": "Judge",
+    "domain": "Law & Legal Services",
+    "summary": "Judge professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Python",
+      "Agile",
+      "Communication",
+      "Statistics",
+      "Figma",
+      "AWS",
+      "C++",
+      "Graphic Design"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 85
+  },
+  {
+    "title": "Professor",
+    "domain": "Education & Research",
+    "summary": "Professor professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "React",
+      "Azure",
+      "Scikit-learn",
+      "HTML",
+      "REST API",
+      "Marketing Strategy"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 64
+  },
+  {
+    "title": "School Teacher",
+    "domain": "Education & Research",
+    "summary": "School Teacher professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Scikit-learn",
+      "Problem Solving",
+      "Node.js",
+      "Java",
+      "CSS",
+      "Agile",
+      "Deep Learning",
+      "Research"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 71
+  },
+  {
+    "title": "Research Scientist",
+    "domain": "Education & Research",
+    "summary": "Research Scientist professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "JavaScript",
+      "Docker",
+      "Research",
+      "PostgreSQL",
+      "TensorFlow",
+      "CSS",
+      "Accounting",
+      "Node.js"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 80
+  },
+  {
+    "title": "Academic Counselor",
+    "domain": "Education & Research",
+    "summary": "Academic Counselor professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "Python",
+      "REST API",
+      "AWS",
+      "C++",
+      "TensorFlow",
+      "Teaching"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 65
+  },
+  {
+    "title": "Journalist",
+    "domain": "Media & Communication",
+    "summary": "Journalist professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "C++",
+      "Linux",
+      "UI Design",
+      "CSS",
+      "Project Management",
+      "Research"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 89
+  },
+  {
+    "title": "Content Writer",
+    "domain": "Media & Communication",
+    "summary": "Content Writer professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "SQL",
+      "Deep Learning",
+      "Docker",
+      "Java",
+      "Machine Learning",
+      "PostgreSQL"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 64
+  },
+  {
+    "title": "Digital Marketer",
+    "domain": "Media & Communication",
+    "summary": "Digital Marketer professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "UI Design",
+      "Graphic Design",
+      "Cybersecurity",
+      "Financial Analysis",
+      "Statistics",
+      "MongoDB",
+      "TensorFlow"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 69
+  },
+  {
+    "title": "Social Media Manager",
+    "domain": "Media & Communication",
+    "summary": "Social Media Manager professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Communication",
+      "Python",
+      "PostgreSQL",
+      "SQL",
+      "Agile",
+      "Docker",
+      "MongoDB",
+      "Project Management"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 93
+  },
+  {
+    "title": "Civil Servant",
+    "domain": "Government & Public Sector",
+    "summary": "Civil Servant professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Docker",
+      "Machine Learning",
+      "Marketing Strategy",
+      "Data Visualization",
+      "UI Design"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 65
+  },
+  {
+    "title": "Defense Officer",
+    "domain": "Government & Public Sector",
+    "summary": "Defense Officer professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "AWS",
+      "Python",
+      "Research",
+      "CSS",
+      "Financial Analysis",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 65
+  },
+  {
+    "title": "Public Policy Analyst",
+    "domain": "Government & Public Sector",
+    "summary": "Public Policy Analyst professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Financial Analysis",
+      "AWS",
+      "Networking",
+      "Azure",
+      "Node.js",
+      "GraphQL"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "3-6",
+    "marketDemandScore": 62
+  },
+  {
+    "title": "Urban Planner",
+    "domain": "Government & Public Sector",
+    "summary": "Urban Planner professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "requiredSkills": [
+      "Java",
+      "Communication",
+      "Project Management",
+      "Deep Learning",
+      "Networking",
+      "Azure",
+      "Cybersecurity",
+      "GraphQL"
+    ],
+    "difficulty": "Beginner",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 80
+  }
+]

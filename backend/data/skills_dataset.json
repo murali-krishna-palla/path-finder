@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "skill": "Python",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 2,
+    "skill": "Java",
+    "category": "Programming",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 3,
+    "skill": "C",
+    "category": "Programming",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 4,
+    "skill": "C++",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 5,
+    "skill": "JavaScript",
+    "category": "Programming",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 6,
+    "skill": "TypeScript",
+    "category": "Programming",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 7,
+    "skill": "Go",
+    "category": "Programming",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 8,
+    "skill": "Rust",
+    "category": "Programming",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 9,
+    "skill": "Kotlin",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 10,
+    "skill": "Swift",
+    "category": "Programming",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 11,
+    "skill": "PHP",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 12,
+    "skill": "Ruby",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 13,
+    "skill": "Scala",
+    "category": "Programming",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 14,
+    "skill": "Dart",
+    "category": "Programming",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 15,
+    "skill": "R",
+    "category": "Programming",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 16,
+    "skill": "HTML",
+    "category": "Web Development",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 17,
+    "skill": "CSS",
+    "category": "Web Development",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 18,
+    "skill": "React",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 19,
+    "skill": "Angular",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 20,
+    "skill": "Vue",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 21,
+    "skill": "Next.js",
+    "category": "Web Development",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 22,
+    "skill": "Node.js",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 23,
+    "skill": "Express.js",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 24,
+    "skill": "REST API",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 25,
+    "skill": "GraphQL",
+    "category": "Web Development",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 26,
+    "skill": "Machine Learning",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 27,
+    "skill": "Deep Learning",
+    "category": "Data & AI",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 28,
+    "skill": "Natural Language Processing",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 29,
+    "skill": "Computer Vision",
+    "category": "Data & AI",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 30,
+    "skill": "TensorFlow",
+    "category": "Data & AI",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 31,
+    "skill": "PyTorch",
+    "category": "Data & AI",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 32,
+    "skill": "Scikit-learn",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 33,
+    "skill": "Data Mining",
+    "category": "Data & AI",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 34,
+    "skill": "Data Visualization",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 35,
+    "skill": "Statistics",
+    "category": "Data & AI",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 36,
+    "skill": "Linear Algebra",
+    "category": "Data & AI",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 37,
+    "skill": "AWS",
+    "category": "Cloud & DevOps",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 38,
+    "skill": "Azure",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 39,
+    "skill": "Google Cloud",
+    "category": "Cloud & DevOps",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 40,
+    "skill": "Docker",
+    "category": "Cloud & DevOps",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 41,
+    "skill": "Kubernetes",
+    "category": "Cloud & DevOps",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 42,
+    "skill": "CI/CD",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 43,
+    "skill": "Terraform",
+    "category": "Cloud & DevOps",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 44,
+    "skill": "Linux",
+    "category": "Cloud & DevOps",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 45,
+    "skill": "Shell Scripting",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 46,
+    "skill": "SQL",
+    "category": "Databases",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 47,
+    "skill": "MySQL",
+    "category": "Databases",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 48,
+    "skill": "PostgreSQL",
+    "category": "Databases",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 49,
+    "skill": "MongoDB",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 50,
+    "skill": "Redis",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 51,
+    "skill": "Firebase",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 52,
+    "skill": "Cassandra",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 53,
+    "skill": "DynamoDB",
+    "category": "Databases",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 54,
+    "skill": "Network Security",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 55,
+    "skill": "Ethical Hacking",
+    "category": "Cybersecurity",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 56,
+    "skill": "Penetration Testing",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 57,
+    "skill": "Cryptography",
+    "category": "Cybersecurity",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 58,
+    "skill": "Threat Analysis",
+    "category": "Cybersecurity",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 59,
+    "skill": "UI Design",
+    "category": "Design",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 60,
+    "skill": "UX Research",
+    "category": "Design",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 61,
+    "skill": "Figma",
+    "category": "Design",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 62,
+    "skill": "Adobe XD",
+    "category": "Design",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 63,
+    "skill": "Graphic Design",
+    "category": "Design",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 64,
+    "skill": "Typography",
+    "category": "Design",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 65,
+    "skill": "Wireframing",
+    "category": "Design",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 66,
+    "skill": "Business Analysis",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 67,
+    "skill": "Project Management",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 68,
+    "skill": "Agile",
+    "category": "Business",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 69,
+    "skill": "Scrum",
+    "category": "Business",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 70,
+    "skill": "Product Strategy",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 71,
+    "skill": "Market Research",
+    "category": "Business",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 72,
+    "skill": "Financial Modeling",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 73,
+    "skill": "Accounting",
+    "category": "Finance",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 74,
+    "skill": "Risk Analysis",
+    "category": "Finance",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 75,
+    "skill": "Portfolio Management",
+    "category": "Finance",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 76,
+    "skill": "Investment Analysis",
+    "category": "Finance",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 77,
+    "skill": "Communication",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 78,
+    "skill": "Leadership",
+    "category": "Soft Skills",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 79,
+    "skill": "Problem Solving",
+    "category": "Soft Skills",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 80,
+    "skill": "Critical Thinking",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 81,
+    "skill": "Team Collaboration",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 82,
+    "skill": "Public Speaking",
+    "category": "Soft Skills",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 83,
+    "skill": "Time Management",
+    "category": "Soft Skills",
+    "difficulty": "Beginner"
+  },
+  {
+    "id": 84,
+    "skill": "Negotiation",
+    "category": "Soft Skills",
+    "difficulty": "Intermediate"
+  },
+  {
+    "id": 85,
+    "skill": "Go Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 86,
+    "skill": "C Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 87,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 88,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 89,
+    "skill": "Google Cloud Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 90,
+    "skill": "R Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 91,
+    "skill": "MongoDB Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 92,
+    "skill": "Team Collaboration Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 93,
+    "skill": "Go Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 94,
+    "skill": "UX Research Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 95,
+    "skill": "C++ Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 96,
+    "skill": "AWS Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 97,
+    "skill": "Accounting Advanced",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 98,
+    "skill": "MongoDB Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 99,
+    "skill": "Typography Advanced Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 100,
+    "skill": "Penetration Testing Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 101,
+    "skill": "Typography Advanced Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 102,
+    "skill": "Scrum Advanced",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 103,
+    "skill": "Azure Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 104,
+    "skill": "PyTorch Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 105,
+    "skill": "Penetration Testing Advanced Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 106,
+    "skill": "DynamoDB Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 107,
+    "skill": "Vue Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 108,
+    "skill": "Machine Learning Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 109,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 110,
+    "skill": "PHP Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 111,
+    "skill": "Rust Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 112,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 113,
+    "skill": "Public Speaking Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 114,
+    "skill": "Time Management Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 115,
+    "skill": "TensorFlow Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 116,
+    "skill": "R Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 117,
+    "skill": "MongoDB Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 118,
+    "skill": "Financial Modeling Advanced",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 119,
+    "skill": "Go Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 120,
+    "skill": "PHP Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 121,
+    "skill": "Typography Advanced Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 122,
+    "skill": "JavaScript Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 123,
+    "skill": "C++ Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 124,
+    "skill": "TensorFlow Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 125,
+    "skill": "Problem Solving Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 126,
+    "skill": "PostgreSQL Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 127,
+    "skill": "PostgreSQL Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 128,
+    "skill": "Next.js Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 129,
+    "skill": "Dart Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 130,
+    "skill": "TensorFlow Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 131,
+    "skill": "TensorFlow Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 132,
+    "skill": "CSS Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 133,
+    "skill": "Typography Advanced Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 134,
+    "skill": "CI/CD Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 135,
+    "skill": "Agile Advanced",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 136,
+    "skill": "JavaScript Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 137,
+    "skill": "Ruby Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 138,
+    "skill": "Dart Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 139,
+    "skill": "Penetration Testing Advanced Advanced Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 140,
+    "skill": "MongoDB Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 141,
+    "skill": "Accounting Advanced Advanced",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 142,
+    "skill": "Threat Analysis Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 143,
+    "skill": "Python Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 144,
+    "skill": "C++ Advanced Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 145,
+    "skill": "Java Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 146,
+    "skill": "Cassandra Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 147,
+    "skill": "MySQL Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 148,
+    "skill": "PostgreSQL Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 149,
+    "skill": "Rust Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 150,
+    "skill": "Linux Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 151,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 152,
+    "skill": "Google Cloud Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 153,
+    "skill": "DynamoDB Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 154,
+    "skill": "PyTorch Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 155,
+    "skill": "Java Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 156,
+    "skill": "Accounting Advanced",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 157,
+    "skill": "Leadership Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 158,
+    "skill": "Graphic Design Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 159,
+    "skill": "DynamoDB Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 160,
+    "skill": "Azure Advanced Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 161,
+    "skill": "Penetration Testing Advanced Advanced Advanced Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 162,
+    "skill": "Linux Advanced Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 163,
+    "skill": "PyTorch Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 164,
+    "skill": "TensorFlow Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 165,
+    "skill": "CI/CD Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 166,
+    "skill": "Go Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 167,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 168,
+    "skill": "Go Advanced Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 169,
+    "skill": "PostgreSQL Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 170,
+    "skill": "Azure Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 171,
+    "skill": "TensorFlow Advanced Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 172,
+    "skill": "TensorFlow Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 173,
+    "skill": "Next.js Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 174,
+    "skill": "TensorFlow Advanced Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 175,
+    "skill": "Typography Advanced Advanced Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 176,
+    "skill": "Penetration Testing Advanced Advanced Advanced Advanced Advanced",
+    "category": "Cybersecurity",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 177,
+    "skill": "CSS Advanced Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 178,
+    "skill": "Wireframing Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 179,
+    "skill": "Java Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 180,
+    "skill": "Ruby Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 181,
+    "skill": "TensorFlow Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 182,
+    "skill": "TensorFlow Advanced Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 183,
+    "skill": "Problem Solving Advanced Advanced",
+    "category": "Soft Skills",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 184,
+    "skill": "PostgreSQL Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 185,
+    "skill": "Cassandra Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 186,
+    "skill": "Dart Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 187,
+    "skill": "CI/CD Advanced Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 188,
+    "skill": "PostgreSQL Advanced Advanced Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 189,
+    "skill": "AWS Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 190,
+    "skill": "TensorFlow Advanced Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 191,
+    "skill": "Financial Modeling Advanced Advanced",
+    "category": "Finance",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 192,
+    "skill": "UI Design Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 193,
+    "skill": "R Advanced Advanced",
+    "category": "Programming",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 194,
+    "skill": "Scrum Advanced",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 195,
+    "skill": "CSS Advanced Advanced Advanced",
+    "category": "Web Development",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 196,
+    "skill": "TensorFlow Advanced",
+    "category": "Data & AI",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 197,
+    "skill": "CI/CD Advanced Advanced Advanced",
+    "category": "Cloud & DevOps",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 198,
+    "skill": "SQL Advanced",
+    "category": "Databases",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 199,
+    "skill": "Product Strategy Advanced",
+    "category": "Business",
+    "difficulty": "Advanced"
+  },
+  {
+    "id": 200,
+    "skill": "Typography Advanced",
+    "category": "Design",
+    "difficulty": "Advanced"
+  }
+]
