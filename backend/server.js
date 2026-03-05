@@ -16,10 +16,27 @@ app.use(express.json());
 const careerRoutes = require("./routes/careerRoutes");
 const roadmapRoutes = require("./routes/roadmapRoutes");
 const skillGapRoutes = require("./routes/skillGapRoutes");
+const recommendationRoutes = require("./routes/recommendationRoutes");
+const authRoutes = require("./routes/authRoutes");
+const session = require("express-session");
+const passport = require("./config/passport");
+
+app.use(
+  session({
+    secret: process.env.SESSION_SECRET || "fallback_secret_change_me",
+    resave: false,
+    saveUninitialized: false
+  })
+);
+
+app.use(passport.initialize());
+app.use(passport.session());
 
 app.use("/api", careerRoutes);
 app.use("/api", roadmapRoutes);
 app.use("/api", skillGapRoutes);
+app.use("/api", recommendationRoutes);
+app.use("/api/auth", authRoutes);
 
 app.get("/", (req, res) => {
   res.send("CareerPath AI Backend Running");
