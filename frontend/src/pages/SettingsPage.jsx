@@ -82,6 +82,13 @@ export const SettingsPage = () => {
               </p>
             </div>
           </div>
+
+          <button
+            onClick={() => navigate('/change-password')}
+            className="w-full bg-purple-500 hover:bg-purple-600 text-white font-bold py-3 px-4 rounded transition"
+          >
+            Change Password
+          </button>
         </div>
       </div>
 

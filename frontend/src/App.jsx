@@ -10,6 +10,9 @@ import { Sidebar } from './components/Sidebar';
 import { HomePage } from './pages/HomePage';
 import { LoginPage } from './pages/LoginPage';
 import { SignupPage } from './pages/SignupPage';
+import { ForgotPasswordPage } from './pages/ForgotPasswordPage';
+import { ResetPasswordPage } from './pages/ResetPasswordPage';
+import { ChangePasswordPage } from './pages/ChangePasswordPage';
 import { GoogleCallbackPage } from './pages/GoogleCallbackPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { ExplorePage } from './pages/ExplorePage';
@@ -36,7 +39,7 @@ function AppLayout() {
   const location = useLocation();
   
   // Pages where sidebar should not take margin space (public pages)
-  const publicPages = ['/', '/login', '/signup', '/auth/google/callback'];
+  const publicPages = ['/', '/login', '/signup', '/forgot-password', '/reset-password', '/auth/google/callback'];
   const shouldApplySidebarMargin = token && !publicPages.includes(location.pathname);
 
   return (
@@ -50,6 +53,8 @@ function AppLayout() {
               <Route path="/" element={<HomePage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/signup" element={<SignupPage />} />
+              <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+              <Route path="/reset-password" element={<ResetPasswordPage />} />
               <Route path="/auth/google/callback" element={<GoogleCallbackPage />} />
               <Route path="/dashboard" element={<PrivateRoute><DashboardPage /></PrivateRoute>} />
               <Route path="/explore" element={<PrivateRoute><ExplorePage /></PrivateRoute>} />
@@ -57,6 +62,7 @@ function AppLayout() {
               <Route path="/profile" element={<PrivateRoute><ProfilePage /></PrivateRoute>} />
               <Route path="/progress" element={<PrivateRoute><ProgressPage /></PrivateRoute>} />
               <Route path="/settings" element={<PrivateRoute><SettingsPage /></PrivateRoute>} />
+              <Route path="/change-password" element={<PrivateRoute><ChangePasswordPage /></PrivateRoute>} />
               <Route path="*" element={<Navigate to="/" />} />
             </Routes>
           </Suspense>

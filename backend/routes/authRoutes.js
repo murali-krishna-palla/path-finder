@@ -27,6 +27,23 @@ router.post(
   authController.login
 );
 
+// FORGOT PASSWORD
+router.post(
+  "/forgot-password",
+  authController.forgotPassword
+);
+
+// RESET PASSWORD
+router.post(
+  "/reset-password/:token",
+  authController.resetPassword
+);
+
+// CHANGE PASSWORD
+router.post(
+  "/change-password",
+  authController.changePassword
+);
 
 // GOOGLE OAUTH
 router.get(

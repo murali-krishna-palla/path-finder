@@ -1,11 +1,13 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { authService } from '../services/authService';
 import { useAuth } from '../hooks/useAuth';
+import { Eye, EyeOff } from 'lucide-react';
 
 export const LoginPage = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const navigate = useNavigate();
@@ -59,13 +61,28 @@ export const LoginPage = () => {
 
           <div>
             <label className="block text-sm font-semibold text-gray-700 mb-2">🔐 Password</label>
-            <input
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              className="input-field"
-              required
-            />
+            <div className="relative">
+              <input
+                type={showPassword ? 'text' : 'password'}
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                className="input-field pr-10"
+                required
+              />
+              <button
+                type="button"
+                onClick={() => setShowPassword(!showPassword)}
+                className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-500 hover:text-primary transition"
+              >
+                {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
+              </button>
+            </div>
+          </div>
+
+          <div className="text-right">
+            <Link to="/forgot-password" className="text-sm text-primary hover:underline font-semibold">
+              Forgot Password?
+            </Link>
           </div>
 
           <button
@@ -100,7 +117,7 @@ export const LoginPage = () => {
         </button>
 
         <p className="text-center mt-6 text-gray-600">
-          Don't have an account? <a href="/signup" className="text-primary hover:underline font-semibold">Sign up</a>
+          Don't have an account? <Link to="/signup" className="text-primary hover:underline font-semibold">Sign up</Link>
         </p>
       </div>
     </div>

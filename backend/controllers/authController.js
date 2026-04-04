@@ -110,10 +110,30 @@ const resetPassword = async (req, res) => {
   }
 };
 
+// CHANGE PASSWORD
+const changePassword = async (req, res) => {
+  try {
+    const userId = req.user?.id || req.body.userId;
+    const { currentPassword, newPassword } = req.body;
+
+    if (!userId) {
+      return res.status(401).json({ message: "Unauthorized" });
+    }
+
+    await authService.changePassword(userId, currentPassword, newPassword);
+
+    res.json({ message: "Password changed successfully" });
+
+  } catch (error) {
+    res.status(400).json({ message: error.message });
+  }
+};
+
 module.exports = {
   signup,
   login,
   googleCallback,
   forgotPassword,
-  resetPassword
+  resetPassword,
+  changePassword
 };
