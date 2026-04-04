@@ -20,6 +20,11 @@ const recommendationRoutes = require("./routes/recommendationRoutes");
 const authRoutes = require("./routes/authRoutes");
 const session = require("express-session");
 const passport = require("./config/passport");
+const profileRoutes = require("./routes/profileRoutes");
+const progressRoutes = require("./routes/progressRoutes");
+const errorHandler = require("./middleware/errorHandler");
+const dashboardRoutes = require("./routes/dashboardRoutes");
+const taskRoutes = require("./routes/taskRoutes");
 
 app.use(
   session({
@@ -29,14 +34,20 @@ app.use(
   })
 );
 
+
 app.use(passport.initialize());
 app.use(passport.session());
-
+app.use("/api", profileRoutes);
 app.use("/api", careerRoutes);
 app.use("/api", roadmapRoutes);
 app.use("/api", skillGapRoutes);
 app.use("/api", recommendationRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api", progressRoutes);
+app.use("/api", dashboardRoutes);
+app.use("/api", taskRoutes);
+app.use(errorHandler);
+
 
 app.get("/", (req, res) => {
   res.send("CareerPath AI Backend Running");

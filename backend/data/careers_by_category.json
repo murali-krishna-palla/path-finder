@@ -1,0 +1,604 @@
+{
+  "categories": [
+    {
+      "id": "tech",
+      "name": "💻 Technology & Engineering",
+      "description": "Build the digital world with cutting-edge technology",
+      "icon": "💻",
+      "careers": [
+        {
+          "id": "software-engineer",
+          "title": "Software Engineer",
+          "domain": "Tech",
+          "category": "tech",
+          "icon": "💻",
+          "summary": "Design, develop, and maintain software applications and systems",
+          "description": "Software Engineers create and maintain applications for web, mobile, and desktop platforms. They work with various programming languages and frameworks to solve complex problems.",
+          "averageSalaryUSD": 120000,
+          "averageSalaryIndia_LPA": 12,
+          "marketDemandScore": 95,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Python",
+            "JavaScript",
+            "Data Structures",
+            "Algorithms",
+            "Git",
+            "REST APIs",
+            "SQL",
+            "System Design"
+          ]
+        },
+        {
+          "id": "full-stack-developer",
+          "title": "Full Stack Developer",
+          "domain": "Tech",
+          "category": "tech",
+          "icon": "🔗",
+          "summary": "Build complete web applications from frontend to backend",
+          "description": "Full Stack Developers handle both client-side and server-side development, creating end-to-end web solutions using modern frameworks and databases.",
+          "averageSalaryUSD": 110000,
+          "averageSalaryIndia_LPA": 11,
+          "marketDemandScore": 90,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "React",
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "HTML/CSS",
+            "JavaScript",
+            "REST APIs",
+            "Git"
+          ]
+        },
+        {
+          "id": "data-scientist",
+          "title": "Data Scientist",
+          "domain": "Tech",
+          "category": "tech",
+          "icon": "📊",
+          "summary": "Extract insights from data using machine learning and statistics",
+          "description": "Data Scientists analyze large datasets, build predictive models, and create data visualizations to help organizations make informed decisions.",
+          "averageSalaryUSD": 130000,
+          "averageSalaryIndia_LPA": 13,
+          "marketDemandScore": 92,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Python",
+            "Statistics",
+            "Machine Learning",
+            "Pandas",
+            "NumPy",
+            "Data Visualization",
+            "SQL",
+            "TensorFlow"
+          ]
+        },
+        {
+          "id": "ai-engineer",
+          "title": "AI/ML Engineer",
+          "domain": "Tech",
+          "category": "tech",
+          "icon": "🤖",
+          "summary": "Develop intelligent systems using artificial intelligence and machine learning",
+          "description": "AI Engineers build and deploy machine learning models, work with neural networks, and create AI-powered applications that can learn and adapt.",
+          "averageSalaryUSD": 150000,
+          "averageSalaryIndia_LPA": 15,
+          "marketDemandScore": 88,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Python",
+            "TensorFlow",
+            "PyTorch",
+            "Neural Networks",
+            "Deep Learning",
+            "Computer Vision",
+            "NLP",
+            "Mathematics"
+          ]
+        },
+        {
+          "id": "cybersecurity-analyst",
+          "title": "Cybersecurity Analyst",
+          "domain": "Tech",
+          "category": "tech",
+          "icon": "🔐",
+          "summary": "Protect systems and data from cyber threats and attacks",
+          "description": "Cybersecurity Analysts monitor networks, identify vulnerabilities, implement security measures, and respond to data breaches and security incidents.",
+          "averageSalaryUSD": 125000,
+          "averageSalaryIndia_LPA": 12,
+          "marketDemandScore": 93,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Network Security",
+            "Linux",
+            "Python",
+            "Ethical Hacking",
+            "Firewalls",
+            "Penetration Testing",
+            "Cryptography",
+            "Security Protocols"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "🏥 Medical & Healthcare",
+      "description": "Heal and care for people's health and well-being",
+      "icon": "🏥",
+      "careers": [
+        {
+          "id": "doctor",
+          "title": "Doctor (MD/MBBS)",
+          "domain": "Medical",
+          "category": "medical",
+          "icon": "👨‍⚕️",
+          "summary": "Provide medical diagnosis and treatment to patients",
+          "description": "Doctors diagnose and treat diseases, prescribe medications, perform surgeries, and provide preventive care to maintain public health.",
+          "averageSalaryUSD": 180000,
+          "averageSalaryIndia_LPA": 10,
+          "marketDemandScore": 85,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Biology",
+            "Chemistry",
+            "Anatomy",
+            "Pharmacology",
+            "Diagnostics",
+            "Patient Communication",
+            "Research",
+            "Clinical Skills"
+          ]
+        },
+        {
+          "id": "dentist",
+          "title": "Dentist (BDS/DDS)",
+          "domain": "Medical",
+          "category": "medical",
+          "icon": "😁",
+          "summary": "Provide oral and dental health treatment",
+          "description": "Dentists diagnose and treat dental diseases, perform cleanings and procedures, and educate patients on oral hygiene.",
+          "averageSalaryUSD": 150000,
+          "averageSalaryIndia_LPA": 8,
+          "marketDemandScore": 80,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Dental Science",
+            "Oral Surgery",
+            "Diagnostics",
+            "Sterilization",
+            "Patient Care",
+            "Orthodontics",
+            "Restorative Dentistry",
+            "Communication"
+          ]
+        },
+        {
+          "id": "pharmacist",
+          "title": "Pharmacist",
+          "domain": "Medical",
+          "category": "medical",
+          "icon": "💊",
+          "summary": "Dispense medications and provide pharmaceutical advice",
+          "description": "Pharmacists dispense medications, provide drug information, counsel patients on medication usage, and ensure safe drug interactions.",
+          "averageSalaryUSD": 130000,
+          "averageSalaryIndia_LPA": 6,
+          "marketDemandScore": 78,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Pharmacology",
+            "Chemistry",
+            "Drug Interactions",
+            "Patient Counseling",
+            "Inventory Management",
+            "Research",
+            "Regulatory Knowledge",
+            "Healthcare IT"
+          ]
+        },
+        {
+          "id": "nurse",
+          "title": "Nurse (BSN/RN)",
+          "domain": "Medical",
+          "category": "medical",
+          "icon": "👩‍⚕️",
+          "summary": "Provide patient care and support in hospitals and clinics",
+          "description": "Nurses support doctors, provide direct patient care, monitor vital signs, administer medications, and ensure patient comfort and safety.",
+          "averageSalaryUSD": 75000,
+          "averageSalaryIndia_LPA": 4,
+          "marketDemandScore": 90,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Patient Care",
+            "Vital Signs Monitoring",
+            "Medication Administration",
+            "Communication",
+            "Clinical Skills",
+            "Empathy",
+            "infection Control",
+            "Documentation"
+          ]
+        },
+        {
+          "id": "physiotherapist",
+          "title": "Physiotherapist",
+          "domain": "Medical",
+          "category": "medical",
+          "icon": "🏃",
+          "summary": "Help patients recover through physical therapy and rehabilitation",
+          "description": "Physiotherapists design and implement treatment plans to help patients recover from injuries, surgeries, and diseases through exercises and physical techniques.",
+          "averageSalaryUSD": 90000,
+          "averageSalaryIndia_LPA": 5,
+          "marketDemandScore": 82,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Anatomy",
+            "Physiology",
+            "Exercise Science",
+            "Patient Assessment",
+            "Treatment Planning",
+            "Manual Therapy",
+            "Rehabilitation",
+            "Sports Medicine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "🏛️ Government & Services",
+      "description": "Serve the nation and build public institutions",
+      "icon": "🏛️",
+      "careers": [
+        {
+          "id": "ias",
+          "title": "IAS (Indian Administrative Service)",
+          "domain": "Government",
+          "category": "government",
+          "icon": "👔",
+          "summary": "Administer and manage government at the district and state level",
+          "description": "IAS officers are top civil servants who lead administration, make policy decisions, and oversee government operations at district, state, and national levels.",
+          "averageSalaryIndia_LPA": 3.5,
+          "marketDemandScore": 85,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "General Knowledge",
+            "Political Science",
+            "Economics",
+            "Administration",
+            "Leadership",
+            "Communication",
+            "Problem Solving",
+            "Public Relations"
+          ]
+        },
+        {
+          "id": "ips",
+          "title": "IPS (Indian Police Service)",
+          "domain": "Government",
+          "category": "government",
+          "icon": "👮",
+          "summary": "Lead police operations and maintain law and order",
+          "description": "IPS officers manage police forces, investigate crimes, maintain public order, and enforce laws at district, state, and national levels.",
+          "averageSalaryIndia_LPA": 3.5,
+          "marketDemandScore": 82,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Law",
+            "Criminal Justice",
+            "Leadership",
+            "Investigation",
+            "Physical Fitness",
+            "Ethics",
+            "Communication",
+            "Decision Making"
+          ]
+        },
+        {
+          "id": "bank-po",
+          "title": "Bank PO (Probationary Officer)",
+          "domain": "Government",
+          "category": "government",
+          "icon": "🏦",
+          "summary": "Manage banking operations and customer relations",
+          "description": "Bank POs manage day-to-day banking operations, handle customer accounts, process loans, and lead teams in banking institutions.",
+          "averageSalaryIndia_LPA": 5,
+          "marketDemandScore": 88,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Banking",
+            "Finance",
+            "Accounting",
+            "Customer Service",
+            "Leadership",
+            "Compliance",
+            "Risk Management",
+            "Communication"
+          ]
+        },
+        {
+          "id": "ssc-officer",
+          "title": "SSC Combined Graduate Level (CGL)",
+          "domain": "Government",
+          "category": "government",
+          "icon": "📋",
+          "summary": "Work as government officer in various departments",
+          "description": "SSC officers work in various central government departments, handling administrative, clerical, and supervisory roles across different sectors.",
+          "averageSalaryIndia_LPA": 4,
+          "marketDemandScore": 80,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "General Knowledge",
+            "Mathematics",
+            "English",
+            "Reasoning",
+            "Administration",
+            "Time Management",
+            "Communication",
+            "Data Management"
+          ]
+        },
+        {
+          "id": "defence",
+          "title": "Defence Officer (Army/Navy/Air Force)",
+          "domain": "Government",
+          "category": "government",
+          "icon": "⚔️",
+          "summary": "Serve in the armed forces and protect the nation",
+          "description": "Defence officers lead military teams, manage operations, ensure national security, and maintain military discipline and standards.",
+          "averageSalaryIndia_LPA": 3.8,
+          "marketDemandScore": 78,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Military Science",
+            "Leadership",
+            "Physical Fitness",
+            "Strategy",
+            "Discipline",
+            "Technical Skills",
+            "Teamwork",
+            "Decision Making"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "💼 Business & Finance",
+      "description": "Drive business growth and manage financial markets",
+      "icon": "💼",
+      "careers": [
+        {
+          "id": "chartered-accountant",
+          "title": "Chartered Accountant (CA)",
+          "domain": "Finance",
+          "category": "business",
+          "icon": "📊",
+          "summary": "Manage finances, audit accounts, and ensure compliance",
+          "description": "CAs prepare financial statements, conduct audits, provide tax advice, and ensure companies comply with financial regulations.",
+          "averageSalaryIndia_LPA": 10,
+          "marketDemandScore": 92,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Accounting",
+            "Auditing",
+            "Taxation",
+            "Financial Analysis",
+            "Compliance",
+            "Excel",
+            "Regulatory Knowledge",
+            "Communication"
+          ]
+        },
+        {
+          "id": "investment-banker",
+          "title": "Investment Banker",
+          "domain": "Finance",
+          "category": "business",
+          "icon": "💰",
+          "summary": "Facilitate mergers, acquisitions, and capital raising",
+          "description": "Investment Bankers advise companies on M&A deals, raise capital through IPOs and bonds, and help structure complex financial transactions.",
+          "averageSalaryIndia_LPA": 15,
+          "marketDemandScore": 80,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Finance",
+            "Valuation",
+            "Financial Modeling",
+            "Negotiation",
+            "Market Analysis",
+            "Communication",
+            "Excel",
+            "Risk Analysis"
+          ]
+        },
+        {
+          "id": "financial-analyst",
+          "title": "Financial Analyst",
+          "domain": "Finance",
+          "category": "business",
+          "icon": "📈",
+          "summary": "Analyze financial data and provide investment recommendations",
+          "description": "Financial Analysts review company financials, analyze market trends, and provide investment recommendations to help clients make informed decisions.",
+          "averageSalaryIndia_LPA": 8,
+          "marketDemandScore": 86,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Financial Analysis",
+            "Data Analysis",
+            "Excel",
+            "Financial Modeling",
+            "Market Research",
+            "Communication",
+            "Stock Analysis",
+            "Forecasting"
+          ]
+        },
+        {
+          "id": "business-analyst",
+          "title": "Business Analyst",
+          "domain": "Business",
+          "category": "business",
+          "icon": "🔍",
+          "summary": "Study business processes and recommend improvements",
+          "description": "Business Analysts examine business operations, identify inefficiencies, recommend solutions, and help implement improvements.",
+          "averageSalaryIndia_LPA": 7,
+          "marketDemandScore": 85,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Data Analysis",
+            "Process Improvement",
+            "Problem Solving",
+            "Excel",
+            "Business Acumen",
+            "Communication",
+            "SQL",
+            "Project Management"
+          ]
+        },
+        {
+          "id": "entrepreneur",
+          "title": "Entrepreneur/Startup Founder",
+          "domain": "Business",
+          "category": "business",
+          "icon": "🚀",
+          "summary": "Build and scale your own business from the ground up",
+          "description": "Entrepreneurs identify opportunities, launch businesses, manage operations, and drive growth in competitive markets.",
+          "averageSalaryIndia_LPA": 5,
+          "marketDemandScore": 75,
+          "difficulty": "Advanced",
+          "requiredSkills": [
+            "Business Strategy",
+            "Finance",
+            "Leadership",
+            "Innovation",
+            "Risk Taking",
+            "Problem Solving",
+            "Sales",
+            "Team Building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "🎨 Design & Creative",
+      "description": "Create beautiful and innovative visual experiences",
+      "icon": "🎨",
+      "careers": [
+        {
+          "id": "ui-ux-designer",
+          "title": "UI/UX Designer",
+          "domain": "Design",
+          "category": "design",
+          "icon": "🎨",
+          "summary": "Design user interfaces and experiences for digital products",
+          "description": "UI/UX Designers create intuitive interfaces, conduct user research, design wireframes and prototypes, and ensure products are user-friendly.",
+          "averageSalaryIndia_LPA": 8,
+          "marketDemandScore": 88,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Figma",
+            "User Research",
+            "Wireframing",
+            "Prototyping",
+            "UI Design",
+            "Psychology",
+            "Accessibility",
+            "Communication"
+          ]
+        },
+        {
+          "id": "graphic-designer",
+          "title": "Graphic Designer",
+          "domain": "Design",
+          "category": "design",
+          "icon": "🖼️",
+          "summary": "Create visual designs for branding, marketing, and communications",
+          "description": "Graphic Designers create logos, marketing materials, brochures, and visual content for print and digital media.",
+          "averageSalaryIndia_LPA": 5,
+          "marketDemandScore": 75,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Adobe Creative Suite",
+            "Visual Design",
+            "Typography",
+            "Color Theory",
+            "Brand Identity",
+            "Layout Design",
+            "Creativity",
+            "Communication"
+          ]
+        },
+        {
+          "id": "video-editor",
+          "title": "Video Editor",
+          "domain": "Design",
+          "category": "design",
+          "icon": "🎬",
+          "summary": "Edit and produce videos for various platforms",
+          "description": "Video Editors edit raw footage, add effects, color grade, and produce final videos for YouTube, social media, films, and commercials.",
+          "averageSalaryIndia_LPA": 6,
+          "marketDemandScore": 82,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Adobe Premiere",
+            "DaVinci Resolve",
+            "Motion Graphics",
+            "Color Grading",
+            "Audio Mixing",
+            "Storytelling",
+            "Technical Skills",
+            "Creativity"
+          ]
+        },
+        {
+          "id": "animator",
+          "title": "Animator (2D/3D)",
+          "domain": "Design",
+          "category": "design",
+          "icon": "🎞️",
+          "summary": "Create animated content for films, games, and digital media",
+          "description": "Animators create 2D and 3D animations for films, video games, advertisements, and interactive media using specialized software.",
+          "averageSalaryIndia_LPA": 7,
+          "marketDemandScore": 80,
+          "difficulty": "Intermediate",
+          "requiredSkills": [
+            "Maya",
+            "Blender",
+            "3D Modeling",
+            "Animation Principles",
+            "Rigging",
+            "Motion Capture",
+            "Storytelling",
+            "Technical Skills"
+          ]
+        },
+        {
+          "id": "content-creator",
+          "title": "Content Creator / Influencer",
+          "domain": "Creative",
+          "category": "design",
+          "icon": "📱",
+          "summary": "Create engaging content for social media and digital platforms",
+          "description": "Content Creators produce videos, photos, blogs, and content for social media platforms, building audiences and monetizing their content.",
+          "averageSalaryIndia_LPA": 4,
+          "marketDemandScore": 78,
+          "difficulty": "Beginner",
+          "requiredSkills": [
+            "Social Media",
+            "Video Production",
+            "Photography",
+            "Copywriting",
+            "Audience Engagement",
+            "Editing",
+            "Marketing",
+            "Consistency"
+          ]
+        }
+      ]
+    }
+  ]
+}
