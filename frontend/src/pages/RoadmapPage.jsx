@@ -99,14 +99,32 @@ export const RoadmapPage = () => {
               </div>
               <div>
                 <p className="text-sm font-medium text-gray-600 mb-2">Market Demand</p>
-                <div className="flex items-center gap-2">
-                  <div className="w-full bg-gray-200 rounded-full h-2">
-                    <div 
-                      className="bg-primary h-2 rounded-full" 
-                      style={{ width: `${(careerDetails.marketDemandScore || 0) * 10}%` }}
-                    ></div>
+                <div className="flex items-center gap-4">
+                  <svg width="80" height="80" viewBox="0 0 80 80" className="transform -rotate-90">
+                    <circle
+                      cx="40"
+                      cy="40"
+                      r="35"
+                      fill="none"
+                      stroke="#e5e7eb"
+                      strokeWidth="6"
+                    />
+                    <circle
+                      cx="40"
+                      cy="40"
+                      r="35"
+                      fill="none"
+                      stroke="#667eea"
+                      strokeWidth="6"
+                      strokeDasharray={`${(careerDetails.marketDemandScore || 0) * 2.2} 220`}
+                      strokeLinecap="round"
+                      style={{ transition: 'stroke-dasharray 0.5s ease' }}
+                    />
+                  </svg>
+                  <div>
+                    <p className="text-2xl font-bold text-primary">{careerDetails.marketDemandScore || 0}/10</p>
+                    <p className="text-xs text-gray-600">Market Demand Score</p>
                   </div>
-                  <span className="text-lg font-semibold">{careerDetails.marketDemandScore || 0}/10</span>
                 </div>
               </div>
             </div>
@@ -292,12 +310,6 @@ export const RoadmapPage = () => {
                 </button>
               </div>
             )}
-          </div>
-        </div>
-      )}
-    </div>
-  );
-};
           </div>
         </div>
       )}
