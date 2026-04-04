@@ -98,7 +98,7 @@ export const ExplorePage = () => {
         {filteredCareers.map((career) => (
           <Link
             key={career._id}
-            to={`/roadmap?career=${career.title}`}
+            to={`/roadmap?career=${encodeURIComponent(career.title)}`}
             className="card p-6 hover:shadow-xl transition cursor-pointer"
           >
             <div className="flex items-start justify-between mb-3">
