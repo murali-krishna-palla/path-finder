@@ -55,6 +55,21 @@ const UserSchema = new mongoose.Schema(
     type: String
   },
 
+  bio: {
+    type: String,
+    default: ""
+  },
+
+  profilePic: {
+    type: String,
+    default: ""
+  },
+
+  location: {
+    type: String,
+    default: ""
+  },
+
   isVerified: {
     type: Boolean,
     default: false

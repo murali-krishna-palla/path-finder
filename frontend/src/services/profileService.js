@@ -6,6 +6,11 @@ export const profileService = {
     return response.data;
   },
 
+  updateProfile: async (profileData) => {
+    const response = await axiosInstance.put('/profile', profileData);
+    return response.data;
+  },
+
   updateSkills: async (skills) => {
     const response = await axiosInstance.put('/profile/skills', { skills });
     return response.data;
@@ -18,6 +23,17 @@ export const profileService = {
 
   updateCareerGoal: async (careerGoal) => {
     const response = await axiosInstance.put('/profile/career-goal', { careerGoal });
+    return response.data;
+  },
+
+  uploadProfilePic: async (file) => {
+    const formData = new FormData();
+    formData.append('profilePic', file);
+    const response = await axiosInstance.post('/profile/upload-pic', formData, {
+      headers: {
+        'Content-Type': 'multipart/form-data',
+      },
+    });
     return response.data;
   },
 };

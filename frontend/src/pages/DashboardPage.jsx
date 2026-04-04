@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
+import { useAuth } from '../hooks/useAuth';
 import { dashboardService } from '../services/dashboardService';
 import { taskService } from '../services/taskService';
 
 export const DashboardPage = () => {
+  const { user } = useAuth();
   const [dashboard, setDashboard] = useState(null);
   const [tasks, setTasks] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -16,16 +18,21 @@ export const DashboardPage = () => {
           taskService.getTodaysTasks(),
         ]);
         setDashboard(dashData);
-        setTasks(tasksData.tasks);
+        setTasks(tasksData.tasks || []);
+        setError('');
       } catch (err) {
-        setError(err.message);
+        console.error('Dashboard fetch error:', err);
+        // Only set error, don't redirect - PrivateRoute handles auth
+        setError(err.response?.data?.message || 'Failed to load dashboard data');
       } finally {
         setLoading(false);
       }
     };
 
-    fetchDashboard();
-  }, []);
+    if (user) {
+      fetchDashboard();
+    }
+  }, [user]);
 
   if (loading) {
     return (

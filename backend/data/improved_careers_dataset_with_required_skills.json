@@ -2,367 +2,394 @@
   {
     "title": "Software Engineer",
     "domain": "Engineering & Technology",
-    "summary": "Software Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Design, develop, and maintain scalable software systems. Software Engineers solve complex problems using programming, algorithms, and system design principles.",
     "requiredSkills": [
-      "Docker",
-      "Cybersecurity",
-      "TensorFlow",
-      "GraphQL",
-      "Azure",
-      "Project Management",
-      "Networking",
-      "Financial Analysis"
+      "Programming Languages (Java/Python/C++)",
+      "System Design & Architecture",
+      "Data Structures & Algorithms",
+      "Object-Oriented Design",
+      "Git & Version Control",
+      "RESTful APIs",
+      "Testing & Debugging",
+      "Problem Solving"
     ],
     "difficulty": "Advanced",
     "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 61
+    "marketDemandScore": 95
   },
   {
     "title": "Frontend Developer",
     "domain": "Engineering & Technology",
-    "summary": "Frontend Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Create engaging user interfaces and experiences. Frontend Developers build interactive web applications using modern frameworks and responsive design principles.",
     "requiredSkills": [
-      "UI Design",
-      "Graphic Design",
-      "Azure",
-      "Research",
-      "PyTorch",
-      "Networking",
-      "Docker",
-      "Python"
+      "HTML & CSS",
+      "JavaScript",
+      "React/Vue/Angular",
+      "UI/UX Design Principles",
+      "Responsive Web Design",
+      "Git & Version Control",
+      "Browser DevTools",
+      "Web Performance Optimization"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 83
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "8-18",
+    "marketDemandScore": 88
   },
   {
     "title": "Backend Developer",
     "domain": "Engineering & Technology",
-    "summary": "Backend Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Build robust server-side applications and databases. Backend Developers handle APIs, databases, and business logic that power applications.",
     "requiredSkills": [
-      "Scikit-learn",
-      "PyTorch",
-      "AWS",
-      "Docker",
-      "Networking"
+      "Server-Side Programming (Node.js/Python/Java)",
+      "Database Management (SQL/NoSQL)",
+      "RESTful API Design",
+      "Authentication & Security",
+      "Microservices Architecture",
+      "Cloud Deployment (AWS/Azure)",
+      "SQL Optimization",
+      "API Documentation"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 95
+    "averageSalaryIndia_LPA": "12-24",
+    "marketDemandScore": 92
   },
   {
     "title": "Full Stack Developer",
     "domain": "Engineering & Technology",
-    "summary": "Full Stack Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Master both frontend and backend development. Full Stack Developers handle complete project implementation from user interface to database.",
     "requiredSkills": [
-      "CSS",
-      "Project Management",
-      "Agile",
-      "C++",
-      "Machine Learning",
-      "Docker",
-      "Figma"
+      "Frontend Skills (HTML/CSS/JavaScript/React)",
+      "Backend Skills (Node.js/Python/Java)",
+      "Database Design & SQL",
+      "RESTful APIs",
+      "Responsive Design",
+      "Git & Version Control",
+      "Cloud Deployment",
+      "Problem Solving"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 66
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "15-28",
+    "marketDemandScore": 90
   },
   {
     "title": "DevOps Engineer",
     "domain": "Engineering & Technology",
-    "summary": "DevOps Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Automate deployment and infrastructure. DevOps Engineers streamline software development and deployment processes using CI/CD pipelines.",
     "requiredSkills": [
-      "Azure",
-      "Java",
-      "Project Management",
-      "REST API",
-      "Python",
-      "Networking",
-      "Content Writing"
+      "Linux & Shell Scripting",
+      "Docker & Containerization",
+      "Kubernetes Orchestration",
+      "CI/CD Pipelines (Jenkins/GitLab CI)",
+      "Cloud Platforms (AWS/Azure/GCP)",
+      "Infrastructure as Code",
+      "Monitoring & Logging",
+      "Security & Networking"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 67
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "16-32",
+    "marketDemandScore": 89
   },
   {
     "title": "Cloud Engineer",
     "domain": "Engineering & Technology",
-    "summary": "Cloud Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Design and manage cloud infrastructure. Cloud Engineers build scalable, secure, and cost-efficient cloud solutions for enterprises.",
     "requiredSkills": [
-      "Accounting",
-      "Data Visualization",
-      "UI Design",
-      "Teaching",
-      "Problem Solving",
-      "MongoDB"
+      "AWS/Azure/Google Cloud Platform",
+      "Cloud Architecture Design",
+      "Virtualization & Containers",
+      "Network Security",
+      "Disaster Recovery Planning",
+      "Cost Optimization",
+      "Infrastructure as Code (Terraform)",
+      "Monitoring & Performance Tuning"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 71
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "16-30",
+    "marketDemandScore": 87
   },
   {
     "title": "Cybersecurity Engineer",
     "domain": "Engineering & Technology",
-    "summary": "Cybersecurity Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Protect systems from cyber threats. Cybersecurity Engineers implement security measures, conduct penetration testing, and manage vulnerabilities.",
     "requiredSkills": [
-      "Statistics",
-      "HTML",
-      "Machine Learning",
-      "PyTorch",
-      "TensorFlow",
-      "UI Design",
-      "Java",
-      "Project Management"
+      "Network Security & Protocols",
+      "Cryptography & Encryption",
+      "Penetration Testing",
+      "Incident Response",
+      "Firewalls & IDS/IPS Systems",
+      "Vulnerability Assessment",
+      "Security Compliance Standards",
+      "Ethical Hacking"
     ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 71
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "18-35",
+    "marketDemandScore": 91
   },
   {
     "title": "Mobile App Developer",
     "domain": "Engineering & Technology",
-    "summary": "Mobile App Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Build mobile applications for iOS and Android. Mobile Developers create responsive, user-friendly apps for smartphones and tablets.",
     "requiredSkills": [
-      "Public Speaking",
-      "Machine Learning",
-      "Java",
-      "TensorFlow",
-      "HTML",
-      "Node.js",
-      "Project Management",
-      "Communication"
+      "iOS Development (Swift/Objective-C)",
+      "Android Development (Kotlin/Java)",
+      "Cross-Platform Frameworks (React Native/Flutter)",
+      "Mobile UI/UX Design",
+      "API Integration",
+      "Database Management",
+      "Performance Optimization",
+      "App Store Publishing"
     ],
-    "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 95
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "10-22",
+    "marketDemandScore": 89
   },
   {
     "title": "Game Developer",
     "domain": "Engineering & Technology",
-    "summary": "Game Developer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Create interactive gaming experiences. Game Developers use specialized engines and programming to build engaging games.",
     "requiredSkills": [
-      "Financial Analysis",
-      "Graphic Design",
-      "Problem Solving",
-      "Linux",
-      "Java",
-      "PyTorch"
+      "Game Engines (Unity/Unreal Engine)",
+      "C# / C++",
+      "3D Graphics & Animation",
+      "Physics Engine Understanding",
+      "Game Logic & AI",
+      "Performance Optimization",
+      "Multiplayer Networking",
+      "Portfolio Building"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 68
+    "averageSalaryIndia_LPA": "14-28",
+    "marketDemandScore": 82
   },
   {
     "title": "Embedded Systems Engineer",
     "domain": "Engineering & Technology",
-    "summary": "Embedded Systems Engineer professionals work in the Engineering & Technology domain and contribute specialized expertise in this field.",
+    "summary": "Develop software for hardware devices. Embedded Engineers create code for microcontrollers and IoT devices.",
     "requiredSkills": [
-      "Content Writing",
-      "Kubernetes",
-      "Java",
-      "Linux",
-      "Node.js",
-      "Public Speaking",
-      "Problem Solving",
-      "Research"
+      "C/C++ Programming",
+      "Microcontroller Architecture",
+      "Real-Time Operating Systems",
+      "Hardware Interfacing",
+      "Firmware Development",
+      "Low-Level Debugging",
+      "IoT Protocol Knowledge",
+      "Hardware Design Understanding"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 88
+    "averageSalaryIndia_LPA": "14-26",
+    "marketDemandScore": 85
   },
   {
     "title": "Data Scientist",
     "domain": "Data & AI",
-    "summary": "Data Scientist professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Extract insights from data using machine learning. Data Scientists analyze complex datasets and build predictive models.",
     "requiredSkills": [
-      "CSS",
-      "UI Design",
-      "Accounting",
-      "PyTorch",
-      "MongoDB",
-      "Financial Analysis"
+      "Python & R Programming",
+      "Machine Learning Algorithms",
+      "Statistics & Probability",
+      "Data Visualization",
+      "SQL & Database Querying",
+      "Big Data Tools (Hadoop/Spark)",
+      "Deep Learning (TensorFlow/PyTorch)",
+      "Experimental Design"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 67
+    "averageSalaryIndia_LPA": "15-30",
+    "marketDemandScore": 88
   },
   {
     "title": "Data Analyst",
     "domain": "Data & AI",
-    "summary": "Data Analyst professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Transform data into actionable insights. Data Analysts examine data to help businesses make informed decisions.",
     "requiredSkills": [
-      "C++",
-      "Figma",
-      "Python",
-      "Problem Solving",
-      "Java",
-      "Financial Analysis",
-      "GraphQL"
+      "SQL & Database Querying",
+      "Data Visualization (Tableau/Power BI)",
+      "Statistical Analysis",
+      "Excel & Google Sheets",
+      "Python/R for Data Analysis",
+      "Business Intelligence Tools",
+      "Dashboard Creation",
+      "Communication Skills"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 71
+    "averageSalaryIndia_LPA": "8-16",
+    "marketDemandScore": 86
   },
   {
     "title": "Machine Learning Engineer",
     "domain": "Data & AI",
-    "summary": "Machine Learning Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Build intelligent systems that learn from data. ML Engineers develop and deploy machine learning models at scale.",
     "requiredSkills": [
-      "UI Design",
-      "MongoDB",
-      "Project Management",
-      "Content Writing",
-      "SQL",
-      "Python",
-      "Problem Solving"
+      "Python Programming",
+      "Machine Learning Frameworks (TensorFlow/PyTorch/Scikit-learn)",
+      "Neural Networks & Deep Learning",
+      "Feature Engineering",
+      "Model Evaluation & Validation",
+      "Big Data Processing",
+      "SQL & Databases",
+      "Cloud Platforms for ML"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 65
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "16-32",
+    "marketDemandScore": 90
   },
   {
     "title": "AI Engineer",
     "domain": "Data & AI",
-    "summary": "AI Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Develop artificial intelligence solutions. AI Engineers create systems that mimic human intelligence and automate complex tasks.",
     "requiredSkills": [
-      "Content Writing",
-      "Communication",
-      "Graphic Design",
-      "Statistics",
-      "PyTorch",
-      "C++"
+      "Python & Advanced Programming",
+      "Deep Learning & Neural Networks",
+      "NLP Techniques",
+      "Computer Vision",
+      "Reinforcement Learning",
+      "TensorFlow & PyTorch",
+      "Algorithm Optimization",
+      "Research & Development"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 61
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "18-35",
+    "marketDemandScore": 87
   },
   {
     "title": "NLP Engineer",
     "domain": "Data & AI",
-    "summary": "NLP Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Process and analyze human language. NLP Engineers build systems that understand and generate natural language.",
     "requiredSkills": [
-      "Scikit-learn",
-      "Graphic Design",
-      "JavaScript",
-      "Machine Learning",
-      "Java",
-      "Problem Solving",
-      "AWS",
-      "Node.js"
+      "Python Programming",
+      "Natural Language Processing Libraries",
+      "Machine Learning for NLP",
+      "Text Mining & Preprocessing",
+      "Language Models & Transformers",
+      "Deep Learning Frameworks",
+      "Text Classification & Sentiment Analysis",
+      "Problem Solving"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 75
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "16-32",
+    "marketDemandScore": 85
   },
   {
     "title": "Computer Vision Engineer",
     "domain": "Data & AI",
-    "summary": "Computer Vision Engineer professionals work in the Data & AI domain and contribute specialized expertise in this field.",
+    "summary": "Build systems that understand images and video. Computer Vision Engineers develop algorithms for image recognition and analysis.",
     "requiredSkills": [
-      "Java",
-      "SQL",
-      "JavaScript",
-      "Project Management",
-      "AWS"
+      "Python Programming",
+      "OpenCV & Image Processing",
+      "Convolutional Neural Networks",
+      "Deep Learning Frameworks",
+      "Object Detection & Recognition",
+      "Video Processing",
+      "TensorFlow & PyTorch",
+      "Algorithm Optimization"
     ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 63
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "16-32",
+    "marketDemandScore": 86
   },
   {
     "title": "Business Analyst",
     "domain": "Business & Management",
-    "summary": "Business Analyst professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "summary": "Bridge business and technology. Business Analysts gather requirements, analyze processes, and recommend solutions.",
     "requiredSkills": [
-      "Kubernetes",
-      "PyTorch",
-      "Scikit-learn",
-      "Financial Analysis",
-      "MongoDB"
+      "Requirements Analysis",
+      "Business Process Modeling",
+      "Data Analysis",
+      "SQL & Databases",
+      "Stakeholder Communication",
+      "Technical Knowledge",
+      "Documentation Skills",
+      "Problem Solving & Critical Thinking"
     ],
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 89
+    "marketDemandScore": 87
   },
   {
     "title": "Product Manager",
     "domain": "Business & Management",
-    "summary": "Product Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "summary": "Guide product strategy and development. Product Managers define vision, prioritize features, and manage product lifecycle.",
     "requiredSkills": [
-      "GraphQL",
-      "Figma",
-      "MongoDB",
-      "Deep Learning",
-      "Content Writing",
-      "Cybersecurity",
-      "Machine Learning",
-      "C++"
+      "Product Strategy & Vision",
+      "Market Research & Analysis",
+      "Customer Discovery",
+      "Data Analysis & Metrics",
+      "Roadmap Development",
+      "Stakeholder Management",
+      "Technical Knowledge",
+      "Communication & Leadership"
     ],
-    "difficulty": "Intermediate",
+    "difficulty": "Advanced",
     "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 92
+    "marketDemandScore": 89
   },
   {
     "title": "Project Manager",
     "domain": "Business & Management",
-    "summary": "Project Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "summary": "Oversee project execution and delivery. Project Managers plan, coordinate, and control projects to meet objectives.",
     "requiredSkills": [
-      "React",
-      "Public Speaking",
-      "Azure",
-      "UI Design",
-      "GraphQL",
-      "Node.js",
-      "Deep Learning",
-      "Content Writing"
+      "Project Planning & Scheduling",
+      "Risk Management",
+      "Team Leadership",
+      "Communication Skills",
+      "Agile & Scrum Methodologies",
+      "Budget Management",
+      "Stakeholder Coordination",
+      "Problem Solving"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 83
+    "averageSalaryIndia_LPA": "12-24",
+    "marketDemandScore": 85
   },
   {
     "title": "Operations Manager",
     "domain": "Business & Management",
-    "summary": "Operations Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "summary": "Optimize business processes and efficiency. Operations Managers streamline workflows and improve organizational performance.",
     "requiredSkills": [
-      "Azure",
-      "Agile",
-      "Cybersecurity",
-      "GraphQL",
-      "Node.js"
+      "Process Optimization",
+      "Supply Chain Management",
+      "Quality Control",
+      "Inventory Management",
+      "Cost Analysis & Control",
+      "Team Management",
+      "Data Analysis",
+      "Leadership & Communication"
     ],
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 92
+    "marketDemandScore": 81
   },
   {
     "title": "Supply Chain Manager",
     "domain": "Business & Management",
-    "summary": "Supply Chain Manager professionals work in the Business & Management domain and contribute specialized expertise in this field.",
+    "summary": "Manage end-to-end supply chain operations. Supply Chain Managers coordinate logistics, procurement, and distribution.",
     "requiredSkills": [
-      "Research",
-      "Accounting",
-      "SQL",
-      "Deep Learning",
-      "Statistics"
+      "Supply Chain Planning",
+      "Logistics Management",
+      "Vendor Management",
+      "Procurement Strategies",
+      "Inventory Optimization",
+      "Cost Reduction",
+      "Data Analysis",
+      "Problem Solving"
     ],
-    "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 82
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "12-22",
+    "marketDemandScore": 80
   },
   {
     "title": "Financial Analyst",
     "domain": "Finance & Accounting",
-    "summary": "Financial Analyst professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "summary": "Analyze financial data and trends. Financial Analysts provide insights for investment and business decisions.",
     "requiredSkills": [
-      "UI Design",
-      "PostgreSQL",
-      "Cybersecurity",
-      "CSS",
-      "TensorFlow",
-      "Accounting",
-      "JavaScript",
-      "Python"
+      "Financial Modeling & Analysis",
+      "Excel & Advanced Spreadsheet Skills",
+      "SQL & Databases",
+      "Financial Statements Understanding",
+      "Investment Analysis",
+      "Valuation Techniques",
+      "Data Visualization",
+      "Communication Skills"
     ],
     "difficulty": "Intermediate",
     "averageSalaryIndia_LPA": "10-20",
@@ -371,499 +398,559 @@
   {
     "title": "Investment Banker",
     "domain": "Finance & Accounting",
-    "summary": "Investment Banker professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "summary": "Facilitate corporate finance transactions. Investment Bankers manage M&A, IPOs, and capital raising.",
     "requiredSkills": [
-      "Public Speaking",
-      "JavaScript",
-      "Docker",
-      "Networking",
-      "C++",
-      "Marketing Strategy"
+      "Financial Modeling & Valuation",
+      "M&A Transaction Knowledge",
+      "Capital Markets Understanding",
+      "Excel & Financial Software",
+      "Negotiation Skills",
+      "Presentation Skills",
+      "Market Research",
+      "Client Relationship Management"
     ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 67
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "20-45",
+    "marketDemandScore": 75
   },
   {
     "title": "Chartered Accountant",
     "domain": "Finance & Accounting",
-    "summary": "Chartered Accountant professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "summary": "Manage accounting and taxation. Chartered Accountants ensure financial compliance and optimize tax strategies.",
     "requiredSkills": [
-      "Financial Analysis",
-      "CSS",
-      "Kubernetes",
-      "Networking",
-      "MongoDB",
-      "Public Speaking",
-      "React",
-      "AWS"
+      "Accounting Standards (IFRS/GAAP)",
+      "Tax Planning & Compliance",
+      "Financial Statement Preparation",
+      "Audit Procedures",
+      "Business Law Knowledge",
+      "Financial Software Proficiency",
+      "Client Communication",
+      "Ethical Standards"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 61
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "12-25",
+    "marketDemandScore": 80
   },
   {
     "title": "Risk Analyst",
     "domain": "Finance & Accounting",
-    "summary": "Risk Analyst professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "summary": "Identify and mitigate financial risks. Risk Analysts assess potential threats to financial stability.",
     "requiredSkills": [
-      "Project Management",
-      "REST API",
-      "Figma",
-      "MongoDB",
-      "Cybersecurity",
-      "Networking",
-      "AWS",
-      "GraphQL"
+      "Risk Assessment & Quantification",
+      "Statistical Analysis",
+      "Financial Modeling",
+      "Risk Management Frameworks",
+      "Compliance Knowledge",
+      "Data Analysis",
+      "Reporting & Documentation",
+      "Problem Solving"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 84
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 78
   },
   {
     "title": "Portfolio Manager",
     "domain": "Finance & Accounting",
-    "summary": "Portfolio Manager professionals work in the Finance & Accounting domain and contribute specialized expertise in this field.",
+    "summary": "Manage investment portfolios for clients. Portfolio Managers make strategic investment decisions to maximize returns.",
     "requiredSkills": [
-      "UI Design",
-      "Linux",
-      "CSS",
-      "Accounting",
-      "AWS",
-      "Networking",
-      "Python"
+      "Investment Strategy & Risk Management",
+      "Financial Analysis & Valuation",
+      "Market Research & Analysis",
+      "Asset Allocation",
+      "Performance Analysis",
+      "Client Communication",
+      "Regulatory Compliance",
+      "Decision Making"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 93
+    "averageSalaryIndia_LPA": "15-32",
+    "marketDemandScore": 76
   },
   {
     "title": "UI/UX Designer",
     "domain": "Design & Creative",
-    "summary": "UI/UX Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "summary": "Create beautiful and functional user experiences. UI/UX Designers blend aesthetics with usability principles.",
     "requiredSkills": [
-      "Financial Analysis",
-      "Public Speaking",
-      "Marketing Strategy",
-      "PostgreSQL",
-      "Statistics"
+      "User Research & Usability Testing",
+      "Wireframing & Prototyping",
+      "Visual Design Principles",
+      "Design Tools (Figma/Adobe XD)",
+      "Information Architecture",
+      "Interaction Design",
+      "Responsive Design",
+      "Communication Skills"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 78
+    "averageSalaryIndia_LPA": "8-16",
+    "marketDemandScore": 85
   },
   {
     "title": "Graphic Designer",
     "domain": "Design & Creative",
-    "summary": "Graphic Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "summary": "Develop visual concepts and designs. Graphic Designers create compelling visual communications across media.",
     "requiredSkills": [
-      "Networking",
-      "Node.js",
-      "React",
-      "Problem Solving",
-      "C++",
-      "Azure",
-      "HTML"
+      "Design Software (Adobe Creative Suite)",
+      "Typography & Layout Design",
+      "Color Theory",
+      "Branding & Identity Design",
+      "Visual Communication",
+      "Photography Basics",
+      "Print & Digital Design",
+      "Creative Problem Solving"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 72
+    "averageSalaryIndia_LPA": "6-14",
+    "marketDemandScore": 78
   },
   {
     "title": "Product Designer",
     "domain": "Design & Creative",
-    "summary": "Product Designer professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
+    "summary": "Design products that solve real user problems. Product Designers combine research, strategy, and creativity.",
     "requiredSkills": [
-      "TensorFlow",
-      "Deep Learning",
-      "Public Speaking",
-      "Machine Learning",
-      "Teaching"
-    ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 63
-  },
-  {
-    "title": "Animation Artist",
-    "domain": "Design & Creative",
-    "summary": "Animation Artist professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Networking",
-      "Project Management",
-      "REST API",
-      "Azure",
-      "PostgreSQL",
-      "Marketing Strategy",
-      "Accounting"
-    ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 62
-  },
-  {
-    "title": "Video Editor",
-    "domain": "Design & Creative",
-    "summary": "Video Editor professionals work in the Design & Creative domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Linux",
-      "Content Writing",
-      "SQL",
-      "Communication",
-      "PyTorch"
-    ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 66
-  },
-  {
-    "title": "Doctor",
-    "domain": "Healthcare & Life Sciences",
-    "summary": "Doctor professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Statistics",
-      "Azure",
-      "Kubernetes",
-      "Deep Learning",
-      "Java",
-      "CSS",
-      "Scikit-learn",
-      "Accounting"
-    ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 94
-  },
-  {
-    "title": "Pharmacist",
-    "domain": "Healthcare & Life Sciences",
-    "summary": "Pharmacist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "HTML",
-      "CSS",
-      "Figma",
-      "Teaching",
-      "Project Management"
-    ],
-    "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 74
-  },
-  {
-    "title": "Biotechnologist",
-    "domain": "Healthcare & Life Sciences",
-    "summary": "Biotechnologist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Docker",
-      "Cybersecurity",
-      "Graphic Design",
-      "Kubernetes",
-      "GraphQL",
-      "PyTorch",
-      "Problem Solving",
-      "TensorFlow"
-    ],
-    "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 70
-  },
-  {
-    "title": "Clinical Researcher",
-    "domain": "Healthcare & Life Sciences",
-    "summary": "Clinical Researcher professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Cybersecurity",
-      "Java",
-      "Graphic Design",
-      "UI Design",
-      "Teaching"
-    ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 71
-  },
-  {
-    "title": "Nutritionist",
-    "domain": "Healthcare & Life Sciences",
-    "summary": "Nutritionist professionals work in the Healthcare & Life Sciences domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "SQL",
-      "Deep Learning",
-      "Agile",
-      "Graphic Design",
-      "Python",
-      "Accounting",
-      "Figma",
-      "CSS"
-    ],
-    "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 68
-  },
-  {
-    "title": "Lawyer",
-    "domain": "Law & Legal Services",
-    "summary": "Lawyer professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
-    "requiredSkills": [
-      "Docker",
-      "Teaching",
-      "Communication",
-      "Java",
-      "Networking",
-      "PyTorch"
+      "User Research & Testing",
+      "Design Thinking Process",
+      "Prototyping & Wireframing",
+      "Design Tools (Figma/Adobe XD)",
+      "Interaction Design",
+      "Visual Design",
+      "Communication Skills",
+      "Iterative Design & Testing"
     ],
     "difficulty": "Intermediate",
     "averageSalaryIndia_LPA": "10-20",
     "marketDemandScore": 83
   },
   {
-    "title": "Corporate Lawyer",
-    "domain": "Law & Legal Services",
-    "summary": "Corporate Lawyer professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "title": "Animation Artist",
+    "domain": "Design & Creative",
+    "summary": "Bring characters and concepts to life through animation. Animation Artists create visual motion content.",
     "requiredSkills": [
-      "REST API",
-      "Kubernetes",
-      "HTML",
-      "Financial Analysis",
-      "Deep Learning"
+      "Animation Software (Maya/Blender/Cinema 4D)",
+      "3D Modeling & Texturing",
+      "Motion Principles & Timing",
+      "Storytelling & Composition",
+      "Character Animation",
+      "VFX Basics",
+      "Visual Effects",
+      "Portfolio Development"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "6-12",
+    "averageSalaryIndia_LPA": "8-18",
+    "marketDemandScore": 76
+  },
+  {
+    "title": "Video Editor",
+    "domain": "Design & Creative",
+    "summary": "Edit and produce video content. Video Editors assemble footage into compelling stories.",
+    "requiredSkills": [
+      "Video Editing Software (Premiere Pro/Final Cut Pro)",
+      "Audio Editing & Mixing",
+      "Color Grading",
+      "Motion Graphics",
+      "Storytelling & Pacing",
+      "Visual Effects Basics",
+      "File Management & Codecs",
+      "Communication Skills"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "6-14",
+    "marketDemandScore": 79
+  },
+  {
+    "title": "Doctor",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Diagnose and treat medical conditions. Doctors provide patient care, make clinical decisions, and manage health outcomes.",
+    "requiredSkills": [
+      "Medical Knowledge & Clinical Practice",
+      "Patient Diagnosis & Assessment",
+      "Patient Care & Empathy",
+      "Medical Research & Evidence-Based Practice",
+      "Communication & Patient Education",
+      "Clinical Decision Making",
+      "Ethical Standards & Professionalism",
+      "Emergency Response & Critical Care"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "12-25",
     "marketDemandScore": 92
+  },
+  {
+    "title": "Pharmacist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Manage medications and patient health. Pharmacists dispense prescriptions and provide medication counseling.",
+    "requiredSkills": [
+      "Pharmacology & Drug Knowledge",
+      "Pharmaceutical Chemistry",
+      "Patient Counseling Skills",
+      "Medication Therapy Management",
+      "Drug Interaction Analysis",
+      "Pharmacy Operations",
+      "Regulatory Compliance",
+      "Communication & Empathy"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "6-12",
+    "marketDemandScore": 78
+  },
+  {
+    "title": "Nurse",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Provide comprehensive patient care and support. Nurses monitor patients, administer treatments, and advocate for patient health.",
+    "requiredSkills": [
+      "Patient Care & Bedside Manner",
+      "Medical Knowledge & Procedures",
+      "Communication & Interpersonal Skills",
+      "Critical Thinking & Problem Solving",
+      "Infection Control & Safety",
+      "Medication Administration",
+      "Vital Signs Monitoring",
+      "Patient Documentation"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "4-9",
+    "marketDemandScore": 90
+  },
+  {
+    "title": "Biotechnologist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Apply biotechnology to solve healthcare and industrial problems. Biotechnologists work with cells, genes, and proteins.",
+    "requiredSkills": [
+      "Molecular Biology & Genetics",
+      "Bioinformatics & Data Analysis",
+      "Laboratory Techniques & Instrumentation",
+      "Protein Engineering",
+      "Cell Culture & Fermentation",
+      "Research Methodologies",
+      "Regulatory Knowledge (GMP/FDA)",
+      "Scientific Writing & Communication"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "8-16",
+    "marketDemandScore": 82
+  },
+  {
+    "title": "Clinical Researcher",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Conduct research to improve medical treatments. Clinical Researchers design and execute studies with human subjects.",
+    "requiredSkills": [
+      "Research Design & Methodology",
+      "Statistical Analysis",
+      "Clinical Trials Management",
+      "Regulatory Compliance (GCP/FDA)",
+      "Medical Knowledge",
+      "Data Management",
+      "Scientific Writing",
+      "Ethics & Informed Consent"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
+    "marketDemandScore": 75
+  },
+  {
+    "title": "Nutritionist",
+    "domain": "Healthcare & Life Sciences",
+    "summary": "Promote health through proper nutrition. Nutritionists assess dietary needs and create personalized nutrition plans.",
+    "requiredSkills": [
+      "Nutrition Science & Biochemistry",
+      "Dietary Assessment & Analysis",
+      "Medical Nutrition Therapy",
+      "Patient Counseling Skills",
+      "Research Methods",
+      "Food Safety & Sanitation",
+      "Communication & Education",
+      "Ethical Practice Standards"
+    ],
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "5-12",
+    "marketDemandScore": 76
+  },
+  {
+    "title": "Lawyer",
+    "domain": "Law & Legal Services",
+    "summary": "Provide legal advice and representation. Lawyers advise clients on legal rights and responsibilities and represent them in court.",
+    "requiredSkills": [
+      "Legal Knowledge & Understanding",
+      "Legal Research & Writing",
+      "Communication & Persuasion",
+      "Negotiation Skills",
+      "Case Management",
+      "Legal Analysis & Reasoning",
+      "Ethical & Professional Standards",
+      "Client Relationship Management"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "12-25",
+    "marketDemandScore": 78
+  },
+  {
+    "title": "Corporate Lawyer",
+    "domain": "Law & Legal Services",
+    "summary": "Handle corporate legal matters. Corporate Lawyers advise on mergers, contracts, compliance, and business law.",
+    "requiredSkills": [
+      "Corporate Law Expertise",
+      "Contract Drafting & Negotiation",
+      "Business Understanding",
+      "Regulatory Compliance",
+      "Mergers & Acquisitions Knowledge",
+      "Legal Research & Writing",
+      "Communication Skills",
+      "Analytical Thinking"
+    ],
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "15-32",
+    "marketDemandScore": 80
   },
   {
     "title": "Legal Advisor",
     "domain": "Law & Legal Services",
-    "summary": "Legal Advisor professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "summary": "Provide legal guidance to organizations. Legal Advisors offer specialized legal counsel and strategy recommendations.",
     "requiredSkills": [
-      "UI Design",
-      "Graphic Design",
-      "HTML",
-      "Data Visualization",
-      "SQL"
+      "Legal Expertise in Specialization",
+      "Regulatory Knowledge",
+      "Legal Research & Analysis",
+      "Contract Review & Drafting",
+      "Risk Assessment",
+      "Communication & Presentation",
+      "Problem Solving",
+      "Organizational Understanding"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 69
+    "averageSalaryIndia_LPA": "14-28",
+    "marketDemandScore": 75
   },
   {
     "title": "Judge",
     "domain": "Law & Legal Services",
-    "summary": "Judge professionals work in the Law & Legal Services domain and contribute specialized expertise in this field.",
+    "summary": "Administer justice and interpret laws. Judges preside over court proceedings and make legal decisions.",
     "requiredSkills": [
-      "Python",
-      "Agile",
-      "Communication",
-      "Statistics",
-      "Figma",
-      "AWS",
-      "C++",
-      "Graphic Design"
+      "Legal Knowledge & Understanding",
+      "Judicial Reasoning & Analysis",
+      "Impartiality & Fairness",
+      "Communication Skills",
+      "Procedural Knowledge",
+      "Legal Writing",
+      "Ethical Standards",
+      "Decision Making Authority"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 85
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "20-40",
+    "marketDemandScore": 72
   },
   {
     "title": "Professor",
     "domain": "Education & Research",
-    "summary": "Professor professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "summary": "Teach and mentor students at higher education. Professors conduct research and deliver lectures in academic institutions.",
     "requiredSkills": [
-      "React",
-      "Azure",
-      "Scikit-learn",
-      "HTML",
-      "REST API",
-      "Marketing Strategy"
+      "Subject Matter Expertise",
+      "Teaching & Pedagogy",
+      "Research Methodology",
+      "Academic Writing",
+      "Mentorship Skills",
+      "Curriculum Development",
+      "Communication Skills",
+      "Publishing & Dissemination"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 64
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "8-18",
+    "marketDemandScore": 76
   },
   {
     "title": "School Teacher",
     "domain": "Education & Research",
-    "summary": "School Teacher professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "summary": "Educate and guide students in schools. Teachers impart knowledge, assess learning, and support student development.",
     "requiredSkills": [
-      "Scikit-learn",
-      "Problem Solving",
-      "Node.js",
-      "Java",
-      "CSS",
-      "Agile",
-      "Deep Learning",
-      "Research"
+      "Subject Knowledge",
+      "Teaching Methodology",
+      "Classroom Management",
+      "Student Assessment",
+      "Communication & Patience",
+      "Curriculum Understanding",
+      "Creative Thinking",
+      "Student Motivation & Support"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "15-30",
-    "marketDemandScore": 71
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "3-8",
+    "marketDemandScore": 88
   },
   {
     "title": "Research Scientist",
     "domain": "Education & Research",
-    "summary": "Research Scientist professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "summary": "Conduct research to expand scientific knowledge. Research Scientists design experiments and publish findings.",
     "requiredSkills": [
-      "JavaScript",
-      "Docker",
-      "Research",
-      "PostgreSQL",
-      "TensorFlow",
-      "CSS",
-      "Accounting",
-      "Node.js"
+      "Research Design & Methodology",
+      "Experimental Design & Execution",
+      "Statistical Analysis",
+      "Scientific Writing & Publishing",
+      "Laboratory Techniques",
+      "Data Analysis & Visualization",
+      "Literature Review",
+      "Innovative Thinking"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "6-12",
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "10-20",
     "marketDemandScore": 80
   },
   {
     "title": "Academic Counselor",
     "domain": "Education & Research",
-    "summary": "Academic Counselor professionals work in the Education & Research domain and contribute specialized expertise in this field.",
+    "summary": "Guide students with academic and career planning. Academic Counselors help students succeed in their educational journey.",
     "requiredSkills": [
-      "UI Design",
-      "Python",
-      "REST API",
-      "AWS",
-      "C++",
-      "TensorFlow",
-      "Teaching"
+      "Counseling & Active Listening",
+      "Academic Planning & Advising",
+      "Career Development Knowledge",
+      "Communication Skills",
+      "Student Assessment",
+      "Problem Solving",
+      "Empathy & Patience",
+      "Educational System Understanding"
     ],
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 65
+    "marketDemandScore": 79
   },
   {
     "title": "Journalist",
     "domain": "Media & Communication",
-    "summary": "Journalist professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "summary": "Report news and inform the public. Journalists investigate stories, conduct interviews, and present news to audiences.",
     "requiredSkills": [
-      "C++",
-      "Linux",
-      "UI Design",
-      "CSS",
-      "Project Management",
-      "Research"
+      "Investigative Research",
+      "Writing & Editing",
+      "Interview Skills",
+      "Source Development",
+      "Communication & Storytelling",
+      "Media Knowledge",
+      "Critical Thinking",
+      "Ethical Journalism Standards"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 89
+    "averageSalaryIndia_LPA": "4-10",
+    "marketDemandScore": 72
   },
   {
     "title": "Content Writer",
     "domain": "Media & Communication",
-    "summary": "Content Writer professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "summary": "Create engaging written content. Content Writers produce articles, blog posts, and copy for various media.",
     "requiredSkills": [
-      "SQL",
-      "Deep Learning",
-      "Docker",
-      "Java",
-      "Machine Learning",
-      "PostgreSQL"
+      "Writing & Copywriting",
+      "SEO Knowledge",
+      "Research Skills",
+      "Content Strategy",
+      "Editing & Proofreading",
+      "Audience Analysis",
+      "Creativity & Storytelling",
+      "Multiple Content Formats"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 64
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "3-8",
+    "marketDemandScore": 81
   },
   {
     "title": "Digital Marketer",
     "domain": "Media & Communication",
-    "summary": "Digital Marketer professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "summary": "Promote brands and products online. Digital Marketers use online channels to reach and engage audiences.",
     "requiredSkills": [
-      "UI Design",
-      "Graphic Design",
-      "Cybersecurity",
-      "Financial Analysis",
-      "Statistics",
-      "MongoDB",
-      "TensorFlow"
+      "Digital Marketing Strategy",
+      "SEO & SEM",
+      "Social Media Marketing",
+      "Content Marketing",
+      "Email Marketing",
+      "Analytics & Data Analysis",
+      "Advertising Platforms",
+      "Campaign Management"
     ],
     "difficulty": "Intermediate",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 69
+    "averageSalaryIndia_LPA": "5-12",
+    "marketDemandScore": 87
   },
   {
     "title": "Social Media Manager",
     "domain": "Media & Communication",
-    "summary": "Social Media Manager professionals work in the Media & Communication domain and contribute specialized expertise in this field.",
+    "summary": "Manage brand presence on social media. Social Media Managers create content and engage communities online.",
     "requiredSkills": [
-      "Communication",
-      "Python",
-      "PostgreSQL",
-      "SQL",
-      "Agile",
-      "Docker",
-      "MongoDB",
-      "Project Management"
+      "Social Media Platform Knowledge",
+      "Content Creation & Curation",
+      "Community Engagement",
+      "Analytics & Metrics",
+      "Crisis Management",
+      "Brand Voice & Strategy",
+      "Communication Skills",
+      "Creativity & Trendsetting"
     ],
-    "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 93
+    "difficulty": "Intermediate",
+    "averageSalaryIndia_LPA": "4-10",
+    "marketDemandScore": 85
   },
   {
     "title": "Civil Servant",
     "domain": "Government & Public Sector",
-    "summary": "Civil Servant professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "summary": "Serve the public through government roles. Civil Servants administer public services and implement policies.",
     "requiredSkills": [
-      "Docker",
-      "Machine Learning",
-      "Marketing Strategy",
-      "Data Visualization",
-      "UI Design"
+      "Public Administration",
+      "Policy Understanding",
+      "Government Procedures",
+      "Communication & Leadership",
+      "Problem Solving",
+      "Ethical Standards",
+      "Public Service Orientation",
+      "Administrative Skills"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 65
+    "averageSalaryIndia_LPA": "6-15",
+    "marketDemandScore": 68
   },
   {
     "title": "Defense Officer",
     "domain": "Government & Public Sector",
-    "summary": "Defense Officer professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "summary": "Protect national security and serve country. Defense Officers lead military operations and personnel.",
     "requiredSkills": [
-      "AWS",
-      "Python",
-      "Research",
-      "CSS",
-      "Financial Analysis",
-      "PostgreSQL",
-      "MongoDB"
+      "Military Training & Tactics",
+      "Leadership & Command",
+      "Strategic Planning",
+      "Weapon Systems Knowledge",
+      "Physical Fitness & Discipline",
+      "Combat Skills",
+      "Decision Making Under Pressure",
+      "National Security Understanding"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "10-20",
-    "marketDemandScore": 65
+    "averageSalaryIndia_LPA": "8-18",
+    "marketDemandScore": 75
   },
   {
     "title": "Public Policy Analyst",
     "domain": "Government & Public Sector",
-    "summary": "Public Policy Analyst professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "summary": "Analyze policies and recommend solutions. Policy Analysts research issues to inform government decisions.",
     "requiredSkills": [
-      "Financial Analysis",
-      "AWS",
-      "Networking",
-      "Azure",
-      "Node.js",
-      "GraphQL"
+      "Policy Research & Analysis",
+      "Data Analysis & Statistics",
+      "Report Writing",
+      "Government Process Knowledge",
+      "Critical Thinking",
+      "Stakeholder Engagement",
+      "Budget & Cost Analysis",
+      "Problem Solving"
     ],
     "difficulty": "Advanced",
-    "averageSalaryIndia_LPA": "3-6",
-    "marketDemandScore": 62
+    "averageSalaryIndia_LPA": "7-16",
+    "marketDemandScore": 74
   },
   {
     "title": "Urban Planner",
     "domain": "Government & Public Sector",
-    "summary": "Urban Planner professionals work in the Government & Public Sector domain and contribute specialized expertise in this field.",
+    "summary": "Design and plan urban development. Urban Planners create sustainable city plans and manage growth.",
     "requiredSkills": [
-      "Java",
-      "Communication",
-      "Project Management",
-      "Deep Learning",
-      "Networking",
-      "Azure",
-      "Cybersecurity",
-      "GraphQL"
+      "Urban Planning Principles",
+      "GIS & Mapping Tools",
+      "Architecture & Design Knowledge",
+      "Stakeholder Engagement",
+      "Environmental Analysis",
+      "Traffic & Transportation Planning",
+      "Zoning & Regulations",
+      "Project Management & Sustainability"
     ],
-    "difficulty": "Beginner",
-    "averageSalaryIndia_LPA": "6-12",
-    "marketDemandScore": 80
+    "difficulty": "Advanced",
+    "averageSalaryIndia_LPA": "8-17",
+    "marketDemandScore": 73
   }
 ]

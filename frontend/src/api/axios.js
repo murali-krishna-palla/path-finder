@@ -12,9 +12,13 @@ const axiosInstance = axios.create({
 // Add token to requests
 axiosInstance.interceptors.request.use(
   (config) => {
-    const token = localStorage.getItem('token');
-    if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
+    try {
+      const token = localStorage.getItem('token');
+      if (token) {
+        config.headers.Authorization = `Bearer ${token}`;
+      }
+    } catch (error) {
+      console.error('Error reading token from localStorage:', error);
     }
     return config;
   },
@@ -26,9 +30,15 @@ axiosInstance.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response?.status === 401) {
+      // Clear stored auth data
       localStorage.removeItem('token');
       localStorage.removeItem('user');
-      window.location.href = '/login';
+      
+      // Only redirect if we're in a browser context and not already on login page
+      const currentPath = window.location.pathname;
+      if (!currentPath.includes('/login') && !currentPath.includes('/signup') && !currentPath.includes('/auth/google')) {
+        window.location.href = '/login?error=Session expired. Please login again.';
+      }
     }
     return Promise.reject(error);
   }

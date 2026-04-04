@@ -15,6 +15,20 @@ const getProfile = async (req, res) => {
 };
 
 
+// UPDATE PROFILE (NAME, EMAIL, BIO, LOCATION, PHONE)
+const updateProfile = async (req, res) => {
+  try {
+
+    const user = await profileService.updateProfile(req.userId, req.body);
+
+    res.json(user);
+
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+};
+
+
 // UPDATE SKILLS
 const updateSkills = async (req, res) => {
   try {
@@ -67,6 +81,7 @@ const updateCareerGoal = async (req, res) => {
 
 module.exports = {
   getProfile,
+  updateProfile,
   updateSkills,
   updateInterests,
   updateCareerGoal

@@ -7,6 +7,21 @@ const getProfile = async (userId) => {
 };
 
 
+// UPDATE PROFILE (NAME, EMAIL, BIO, LOCATION)
+const updateProfile = async (userId, profileData) => {
+  const allowedFields = ['name', 'email', 'bio', 'location', 'phone'];
+  const updateData = {};
+  
+  allowedFields.forEach(field => {
+    if (profileData[field] !== undefined) {
+      updateData[field] = profileData[field];
+    }
+  });
+
+  return await userRepo.updateUserById(userId, updateData);
+};
+
+
 // UPDATE SKILLS
 const updateSkills = async (userId, skills) => {
   return await userRepo.updateUserById(userId, { skills });
@@ -26,6 +41,7 @@ const updateCareerGoal = async (userId, careerGoal) => {
 
 module.exports = {
   getProfile,
+  updateProfile,
   updateSkills,
   updateInterests,
   updateCareerGoal

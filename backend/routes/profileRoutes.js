@@ -8,6 +8,12 @@ const authMiddleware = require("../middleware/authMiddleware");
 router.get("/profile", authMiddleware, profileController.getProfile);
 
 router.put(
+  "/profile",
+  authMiddleware,
+  profileController.updateProfile
+);
+
+router.put(
   "/profile/skills",
   authMiddleware,
   profileController.updateSkills
